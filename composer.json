@@ -1,0 +1,14 @@
+{
+    "name": "paydia/paydia-helper-php",
+    "description": "Reusable helper functions for CodeIgniter 3 applications.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "files": [
+            "src/kibana_log_helper.php"
+        ]
+    }
+}
